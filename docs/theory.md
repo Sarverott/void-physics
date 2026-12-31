@@ -71,15 +71,18 @@ and the model has no amplitudes or interference.
 
 ## What the model measured
 
-Run `void-physics` to repeat these.
+Run `uv run void-physics` to repeat these, or open `notebooks/01-first-universe.ipynb`.
 
 1. **A speed limit is not the speed of everything.** Nothing passes one place per
    moment, which is built in by the carrier's reach. The speed below it depends on
    the pattern: in the sample, a change under rule 110 moved left at 0.70 and
    right at 0.38.
-2. **Erasure is a property of the pattern.** Out of 8 bits, rule 110 lost 2.51
-   after 8 moments and rule 90 lost all 8, while rules 150 and 170 lost none.
-   "The past cannot be recovered" is not true of every universe with events.
+2. **Erasure depends on the pattern and on the carrier.** On 8 places, rule 110
+   lost 2.51 of 8 bits after 8 moments and rule 90 lost all 8, while rules 150 and
+   170 lost none. But rule 150 does lose bits on 3, 6, 9 or 12 places: exact algebra
+   (`exact_erased_bits`) gives 2 bits in one moment whenever the size, from 3 to 24,
+   is a multiple of 3, and none otherwise. "The past cannot be recovered" is not
+   true of every universe with events.
 3. **Force runs out, but not steadily.** Under the consensus pattern it reached 0
    in every run and stayed there: rest, with nothing left to settle. On the way
    it rises as well as falls.
