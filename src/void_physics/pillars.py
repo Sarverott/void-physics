@@ -1,3 +1,8 @@
+# SPDX-FileCopyrightText: 2022-2026 Sett Sarverott
+# SPDX-License-Identifier: Apache-2.0
+# Maintainer: Sett Sarverott <sett@sarverott.com>
+# Repository: https://github.com/Sarverott/void-physics
+
 """The parts of a universe that are given before anything happens.
 
 In the 2022 notation: `Carrier` is C, `Pattern.alphabet` is bV and
