@@ -13,10 +13,15 @@ Repository: https://github.com/Sarverott/void-physics
 
 A small universe made of the four pillars, with no clock inside it. [docs/theory.md](docs/theory.md) says what is assumed, what was measured and what is still open. Older code and notes are in [resources/](resources/).
 
+It uses sympy for exact algebra, numpy and matplotlib for pictures, and Jupyter for notebooks. [uv](https://docs.astral.sh/uv/) installs them on the first run.
+
 ```sh
-PYTHONPATH=src python3 -m void_physics                  # run the experiments
-PYTHONPATH=src python3 -m unittest discover -s tests    # run the tests
+uv run void-physics                          # run the experiments
+uv run jupyter lab notebooks                 # open the notebooks
+uv run python -m unittest discover -s tests  # run the tests
 ```
+
+Start with [notebooks/01-first-universe.ipynb](notebooks/01-first-universe.ipynb).
 
 ## Licence
 
