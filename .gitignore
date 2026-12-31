@@ -15,6 +15,7 @@ _book
 *.mobi
 *.pdf
 
+temp
 
 # Created by https://www.toptal.com/developers/gitignore/api/python,node,jupyternotebooks,cmake,composer,dotnetcore
 # Edit at https://www.toptal.com/developers/gitignore?templates=python,node,jupyternotebooks,cmake,composer,dotnetcore
