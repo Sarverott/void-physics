@@ -1,3 +1,10 @@
+<!--
+SPDX-FileCopyrightText: 2022-2026 Sett Sarverott
+SPDX-License-Identifier: CC-BY-SA-4.0
+Maintainer: Sett Sarverott <sett@sarverott.com>
+Repository: https://github.com/Sarverott/void-physics
+-->
+
 # Void Physics: the working core
 
 This page keeps only what the Python model can express or test. The sources are
