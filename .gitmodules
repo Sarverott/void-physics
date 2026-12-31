@@ -1,3 +1,6 @@
 [submodule "Dogmat Technomantycznej Matematyki"]
 	path = resources/docs/lang.pl-PL/Dogmat Technomantycznej Matematyki
 	url = https://github.com/Sarverott/omnimath.git
+[submodule "docs/LICENSES"]
+	path = docs/LICENSES
+	url = https://gist.github.com/dc35532009e9f0ebb22c82dbcfde057b.git
