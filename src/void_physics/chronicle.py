@@ -1,3 +1,8 @@
+# SPDX-FileCopyrightText: 2022-2026 Sett Sarverott
+# SPDX-License-Identifier: Apache-2.0
+# Maintainer: Sett Sarverott <sett@sarverott.com>
+# Repository: https://github.com/Sarverott/void-physics
+
 """The outside view: an observer who writes down what the universe forgets."""
 
 from dataclasses import dataclass

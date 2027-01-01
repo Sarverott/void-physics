@@ -1,3 +1,10 @@
+<!--
+SPDX-FileCopyrightText: 2022-2026 Sett Sarverott
+SPDX-License-Identifier: CC-BY-SA-4.0
+Maintainer: Sett Sarverott <sett@sarverott.com>
+Repository: https://github.com/Sarverott/void-physics
+-->
+
 # Physics of the Void - postulat fizyki przestrzeni
 
 > `[PL:]` Niniejsza publikacja opisuje autorską teorię Void Physics (Fizykę Pustki), która przedstawia wszechświat jako zaawansowany system obliczeniowy oparty na informacjach, a nie tylko na materii. Kluczowym elementem jest Aksjomat Sarverotta, definiujący rzeczywistość poprzez cztery składowe: wartości, wzory, zdarzenia oraz nośnik, jakim jest przestrzeń. Kwestionuje ona tradycyjne pojmowanie czasu, uznając go za nieistniejący wymiar lub siłę o wartości nie w okolicach -1D wynikłą z kolapsu struktur ułamkorych wymiarowości niezrównoważonych. Temporalna wymiarowość czasu, która jedynie porządkuje chronologię zachodzących procesów stanowić ma reprezentację ustrukturyzowanych spujnych procesów domierzania stanu właściwego braku równowagi stanów dążących do konsensusu relacyjnego. Pośród tekstów tu zawartych znaleźć można wyjaśnienia określające zjawiska fizyczne, takie jak fotony, elektrony czy inne obiekty niestandardowej materialności jako w rzeczywistości ekspresje wystąpień jednostkowych wyjątków określanych błędami w kontekście programistycznym obsługiwanymi przez logikę obsługi pokrewną try-catch czy też formy drgań przestrzennego nośnika jako oscylacjami w cyfrowej tkance kosmosu. Rozważania obejmują również alternatywne spojrzenie na grawitację jako efekt napięcia powierzchniowego przestrzeni oraz hipotezę, że kosmos może się kurczyć zamiast rozszerzać. 
@@ -10,6 +17,10 @@ A small universe made of the four pillars, with no clock inside it. [docs/theory
 PYTHONPATH=src python3 -m void_physics                  # run the experiments
 PYTHONPATH=src python3 -m unittest discover -s tests    # run the tests
 ```
+
+## Licence
+
+Code is under the [Apache License 2.0](LICENSE). The theory, documentation and notes are under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 
 ---
 

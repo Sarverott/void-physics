@@ -1,0 +1,14 @@
+Void Physics
+Copyright 2022-2026 Sett Sarverott
+
+https://github.com/Sarverott/void-physics
+
+Created and maintained by Sett Sarverott <sett@sarverott.com>.
+
+The code is licensed under the Apache License 2.0. The theory, the documentation
+and the notes are licensed under Creative Commons Attribution-ShareAlike 4.0
+International. The licence gives no right to use the names of Void Physics or of
+its author to present another work as theirs.
+
+The submodule in resources/ (omnimath) has its own licence, GNU GPL v3.
+Versions published before this change stay available under CC BY 4.0.

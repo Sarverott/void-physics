@@ -1,0 +1,38 @@
+# Licences of the files that cannot carry a header, and of the old material in
+# resources/, which stays as it was. Later entries win over earlier ones.
+version = 1
+
+[[annotations]]
+path = [
+  ".dockerignore",
+  ".gitignore",
+  ".gitmodules",
+  "AUTHORS",
+  "Dockerfile",
+  "LICENSE",
+  "NOTICE",
+  "REUSE.toml",
+  "compose.yaml",
+  "uv.lock",
+]
+SPDX-FileCopyrightText = "2022-2026 Sett Sarverott"
+SPDX-License-Identifier = "Apache-2.0"
+
+[[annotations]]
+path = ["notebooks/**/*.ipynb", "resources/**"]
+SPDX-FileCopyrightText = "2022-2026 Sett Sarverott"
+SPDX-License-Identifier = "CC-BY-SA-4.0"
+
+[[annotations]]
+path = [
+  "resources/*.json",
+  "resources/*.lock",
+  "resources/*.py",
+  "resources/*.toml",
+  "resources/config/**",
+  "resources/scripts/**",
+  "resources/src/**",
+  "resources/tools/**",
+]
+SPDX-FileCopyrightText = "2022-2026 Sett Sarverott"
+SPDX-License-Identifier = "Apache-2.0"
